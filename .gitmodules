@@ -8,3 +8,6 @@
 [submodule "spfcICOMP"]
 	path = spfcICOMP
 	url = https://github.com/ilovemaths/spfcicomp
+[submodule "ssurvdr"]
+	path = ssurvdr
+	url = https://github.com/ilovemaths/ssurvdr
